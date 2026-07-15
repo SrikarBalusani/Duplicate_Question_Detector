@@ -1,4 +1,4 @@
-# Duplicate Question Detector
+# Duplicate Question Detector using Machine Learning
 
 ## About
 
